@@ -5,4 +5,3 @@ _Welcome to the_ **third-repostiry wiki!**
 trial 1
 * hi
 * hello
-1. satya
